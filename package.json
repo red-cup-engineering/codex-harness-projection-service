@@ -8,6 +8,10 @@
     "type": "git",
     "url": "git+https://github.com/red-cup-engineering/codex-harness-projection-service.git"
   },
+  "exports": {
+    "./projector": "./src/projector.mjs",
+    "./package.json": "./package.json"
+  },
   "bin": {
     "project-office-context": "./scripts/project-office-context.mjs"
   },
